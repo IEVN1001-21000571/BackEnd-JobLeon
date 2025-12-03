@@ -1,11 +1,10 @@
 import requests
+import os
+api_key = os.getenv('SENDINBLUE_API_KEY')
 
-RAW_KEY = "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" 
-
-BREVO_API_KEY = RAW_KEY.strip()
 
 def send_verification_email(user_email, user_name, code):
-    API_KEY = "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" 
+    API_KEY = "" 
 
     FINAL_KEY = API_KEY.strip()
 
